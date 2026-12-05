@@ -1,17 +1,46 @@
-﻿# Privacy Policy
+# Privacy Policy — AK Creator Automation Studio
 
-Effective: December 5, 2026
+Effective Date: December 5, 2026
 
-YouTube AI Studio accesses authorised YouTube channel information, video metadata and analytics to support content management.
+## 1. Introduction
 
-OAuth credentials and tokens are stored locally. YouTube data is processed for authorised application functions.
+AK Creator Automation Studio is an independently developed personal desktop application for YouTube content management.
+
+## 2. Data Access
+
+The application accesses authorised YouTube channel information, video metadata and analytics through YouTube API Services.
+
+## 3. Use of Information
+
+Accessed information is used to support authorised content management, video uploads, scheduling and analytics.
+
+## 4. Data Storage
+
+OAuth credentials and access tokens are stored locally on the application operator's computer.
+
+## 5. Data Privacy
 
 Google account data is not sold or used for advertising.
 
-Users can revoke access at https://myaccount.google.com/permissions and request deletion of locally stored data through the application operator.
+## 6. Revoking Access and Data Deletion
 
-The application uses YouTube API Services and is subject to the Google Privacy Policy: https://policies.google.com/privacy
+Users can revoke application access through:
 
-Contact: 04kr.abhay@gmail.com
+https://myaccount.google.com/permissions
 
-[Home](index.html)
+Users can request deletion of locally stored data by contacting the application operator.
+
+## 7. Google Privacy Policy
+
+This application uses YouTube API Services.
+
+Google Privacy Policy:
+https://policies.google.com/privacy
+
+## 8. Contact Information
+
+For privacy-related questions or data deletion requests:
+
+04kr.abhay@gmail.com
+
+[Home](index.html) | [Terms of Service](terms.html)
