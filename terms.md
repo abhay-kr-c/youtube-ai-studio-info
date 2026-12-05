@@ -1,15 +1,37 @@
-﻿# Terms of Service
+# Terms of Service — AK Creator Automation Studio
 
-Effective: December 5, 2026
+Effective Date: December 5, 2026
 
-YouTube AI Studio is a personal content management application intended for authorised channel owners.
+## 1. Application Overview
 
-Users must comply with YouTube Terms of Service: https://www.youtube.com/t/terms
+AK Creator Automation Studio is an independently developed personal desktop application intended for authorised YouTube channel owners.
 
-Users are responsible for reviewing generated content, copyright compliance and publication decisions.
+## 2. Authorised Use
+
+Users must only access and manage YouTube channels for which they have appropriate authorisation.
+
+## 3. YouTube Terms of Service
+
+By using this application, users agree to comply with the YouTube Terms of Service:
+
+https://www.youtube.com/t/terms
+
+## 4. User Responsibilities
+
+Users are responsible for reviewing generated content, ensuring copyright compliance, maintaining account security and making publication decisions.
+
+## 5. Application Availability
 
 The application is provided as is, without guarantees of availability, accuracy or performance.
 
-Contact: 04kr.abhay@gmail.com
+## 6. Third-Party Services
 
-[Home](index.html)
+The application uses YouTube API Services and is not affiliated with, endorsed by, or sponsored by Google or YouTube.
+
+## 7. Contact
+
+For questions or support:
+
+04kr.abhay@gmail.com
+
+[Home](index.html) | [Privacy Policy](privacy.html)﻿
