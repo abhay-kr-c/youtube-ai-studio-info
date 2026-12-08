@@ -1,32 +1,70 @@
 # Terms of Service — AK Creator Automation Studio
 
-Effective: December 5, 2026
+**Effective Date:** December 5, 2026  
+**Last Updated:** December 8, 2026
 
-## 1. Application Purpose
+## 1. Acceptance of Terms
 
-AK Creator Automation Studio is a personal desktop content management application intended for authorised YouTube channel owners.
+By accessing or using AK Creator Automation Studio, users agree to these Terms of Service and the application's Privacy Policy.
 
-## 2. Authorised Use
+Users who do not agree with these terms should discontinue use of the application.
 
-Users must only access and manage channels for which they have appropriate authorisation.
+## 2. Application Purpose
 
-## 3. YouTube Terms of Service
+AK Creator Automation Studio is an independently developed personal desktop application designed to assist authorised YouTube channel operators with:
 
-Users must comply with the YouTube Terms of Service:
+- Independent content research.
+- AI-assisted script writing and editing.
+- Fact-checking and content review.
+- YouTube Shorts and long-form video production.
+- User-approved video uploads.
+- Channel performance and analytics reporting.
+- Account authorization and security management.
+
+Certain features may be restricted, experimental or unavailable pending further development and applicable platform approvals.
+
+## 3. Authorised Use
+
+Users must only connect, access and manage YouTube channels for which they have appropriate authorization.
+
+Users must not attempt to bypass authentication, account restrictions, security safeguards, upload approval requirements or platform limitations.
+
+Users are responsible for maintaining the security of their Google account, Windows user account and application environment.
+
+## 4. Google and YouTube API Services
+
+The application uses Google OAuth 2.0 and YouTube API Services to provide authorised functionality.
+
+By using the application's YouTube integration, users agree to be bound by the applicable YouTube Terms of Service.
+
+YouTube Terms of Service:
+
 https://www.youtube.com/t/terms
 
-## 4. User Responsibilities
+YouTube API Services Terms of Service:
 
-Users are responsible for reviewing generated content, copyright compliance and publication decisions.
+https://developers.google.com/youtube/terms/api-services-terms-of-service
 
-## 5. Disclaimer
+Google Privacy Policy:
 
-The application is provided as is, without guarantees of availability, accuracy or performance.
+https://policies.google.com/privacy
 
-This application is independently developed and is not affiliated with, endorsed by, or sponsored by Google or YouTube.
+The application is intended to operate in accordance with applicable Google API Services User Data Policy and YouTube API developer requirements.
 
-## 6. Contact
+## 5. Artificial Intelligence and Generated Content
 
-04kr.abhay@gmail.com
+The application may use local and cloud-based artificial intelligence services to assist with independent content creation, research, editing and visual analysis.
 
-[Home](index.html) | [Privacy Policy](privacy.html)
+AI-generated information may contain inaccuracies, omissions or misleading statements.
+
+Users are responsible for independently reviewing generated content before uploading or publishing it.
+
+The application does not guarantee that AI-generated content is accurate, original, copyright-free, suitable for monetization or compliant with all applicable requirements.
+
+## 6. Video Uploads and Publishing
+
+The application's secure upload workflow requires explicit user approval before submitting a video upload.
+
+Users are responsible for reviewing:
+
+- The
